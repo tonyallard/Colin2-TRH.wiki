@@ -5,7 +5,7 @@ This page will document the _many_ issues I have run into when integrating Colin
 
 ### yyFlexLexer
 
-`../VALfiles/parsing/libParsePDDL.a(pddl+.o):(.rodata._ZTV11yyFlexLexer[vtable for yyFlexLexer]+0x50): undefined reference to `yyFlexLexer::yywrap()'`
+`../VALfiles/parsing/libParsePDDL.a(pddl+.o):(.rodata._ZTV11yyFlexLexer[vtable for yyFlexLexer]+0x50): undefined reference to \`yyFlexLexer::yywrap()'`
 
 There is a utility in the src/VALFiles/parsing directory called fixyywrap. Run it twice giving 2 arguments, each that point to the directory just mentioned.
 
