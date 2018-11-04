@@ -1,4 +1,16 @@
-# Linking OSI COIN-OR Libraries
+This page will document issues encountered when linking the {colin,popf}-trh executable.
+
+## yyFlexLexer
+
+`../VALfiles/parsing/libParsePDDL.a(pddl+.o):(.rodata._ZTV11yyFlexLexer[vtable for yyFlexLexer]+0x50): undefined reference to 'yyFlexLexer::yywrap()'`
+
+There is a utility in the src/VALFiles/parsing directory called fixyywrap. Run it twice giving 2 arguments, each that point to the directory just mentioned.
+
+i.e. `./fixyywrap . .`
+
+Don't forget to clear the build directory and build clean
+
+## Linking OSI COIN-OR Libraries
 
 On some systems (e.g. Ubuntu 14.04), cmake can have trouble finding all of the libraries associated with COIN-OR. Typically you will see something like this:
 ```
