@@ -20,9 +20,9 @@ On some systems (e.g. Ubuntu 14.04), cmake can have trouble finding all of the l
 
 Here we are missing two libraries; CGL_LIBRARIES, and OSI_INCLUDES. The fix for each is separate. 
 
-For OSI_Includes at the terminal run the following:
+For CGL_LIBRARIES, make sure you have the coinor-libcgl-dev package installed. For OSI_Includes at the terminal run the following:
 
-`user@ubuntu$ locate -i *config.h | grep coin`
+`user@ubuntu$ locate -i *osi*.h | grep coin`
 
 From there you should find the OSI Config header file. In my case it was called OsiConfig.h. Head to:
 /home/user/path/to/popf-trh/src/cmake/modules/FindOSI.cmake
