@@ -1,4 +1,4 @@
-# Linking0 OSI COIN-OR Libraries
+# Linking OSI COIN-OR Libraries
 
 On some systems (e.g. Ubuntu 14.04), cmake can have trouble finding all of the libraries associated with COIN-OR. Typically you will see something like this:
 
@@ -17,7 +17,9 @@ CGL_LIBRARIES (ADVANCED)
 See also "/home/user/path/to/popf-trh/compile/CMakeFiles/CMakeOutput.log".
 make: *** No rule to make target `popf3-clp'.  Stop.`
 
-Here we are missing two libraries; CGL_LIBRARIES, and OSI_INCLUDES. The fix for each is separate. For OSI_Includes at the terminal run the following:
+Here we are missing two libraries; CGL_LIBRARIES, and OSI_INCLUDES. The fix for each is separate. 
+
+For OSI_Includes at the terminal run the following:
 
 `user@ubuntu$ locate -i *config.h | grep coin`
 
