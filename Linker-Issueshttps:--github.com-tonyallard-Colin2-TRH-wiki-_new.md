@@ -15,7 +15,7 @@ CGL_LIBRARIES (ADVANCED)
 
 -- Configuring incomplete, errors occurred!
 See also "/home/user/path/to/popf-trh/compile/CMakeFiles/CMakeOutput.log".
-make: *** No rule to make target `popf3-clp'.  Stop.`
+make: *** No rule to make target 'popf3-clp'.  Stop.`
 
 Here we are missing two libraries; CGL_LIBRARIES, and OSI_INCLUDES. The fix for each is separate. 
 
