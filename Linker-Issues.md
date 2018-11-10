@@ -8,7 +8,9 @@ There is a utility in the src/VALFiles/parsing directory called fixyywrap. Run i
 
 i.e. `./fixyywrap . .`
 
-Don't forget to clear the build directory and build clean
+Don't forget to clean before you build.
+
+If this does not work. Open the file pddl+.lex. find the line that reads `%option case-insensitive` and underneath that line put `%option noyywrap`. Again, don't forget to clean before you build.
 
 ## Linking OSI COIN-OR Libraries
 
